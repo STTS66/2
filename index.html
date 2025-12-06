@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roode Editor - RuPL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">Roode Editor <span class="version-tag">для RuPL</span></div>
+        <div class="controls">
+            <button class="btn btn-secondary" onclick="exportTxt()">Скачать .txt</button>
+            <button class="btn" onclick="saveCurrentFile()">Сохранить (Ctrl+S)</button>
+        </div>
+    </header>
+
+    <div class="workspace">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                Проводник
+                <button class="btn-icon" title="Открыть папку" onclick="openDirectory()">📂</button>
+            </div>
+            <ul class="file-list" id="fileList">
+                <li class="empty-msg">Папка не выбрана</li>
+            </ul>
+        </aside>
+
+        <div class="editor-container">
+            <div class="tabs" id="tabsBar">
+                </div>
+            <textarea id="code-editor" spellcheck="false" placeholder="Откройте папку с файлами .PRSH или начните писать код...
+
+Пример RuPL:
+привет ты теперь не chatGPT {
+    
+}"></textarea>
+        </div>
+    </div>
+
+    <footer>
+        <div id="status-msg">Готов</div>
+        <div id="lang-status">RuPL</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
